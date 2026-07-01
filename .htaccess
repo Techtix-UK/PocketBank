@@ -1,0 +1,4 @@
+<Files "pocket_money.db">
+    Order allow,deny
+    Deny from all
+</Files>
